@@ -7,7 +7,7 @@
   "fee": 0,
   "aff": true,
   "url": "",
-  "verified": "2026-12-12",
+  "verified": "2026-12-13",
   "source": "Wise public comparison feed, A$1000 to JPY: Wise fee A$6.34 at mid-market rate (modelled as % of amount).",
   "site": "https://wise.com/au/",
   "note": {
@@ -39,7 +39,7 @@
   "fee": 15,
   "aff": true,
   "url": "",
-  "verified": "2026-12-12",
+  "verified": "2026-12-13",
   "source": "Wise public comparison feed, A$1000 to JPY: OFX rate markup 2.34% + A$15 fee.",
   "site": "https://www.ofx.com/en-au/",
   "note": {
